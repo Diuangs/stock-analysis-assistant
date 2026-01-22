@@ -1,0 +1,18 @@
+{
+  "AAPL_kb_20251122_225720": {
+    "status": "failed",
+    "error_msg": "Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-3m5iQ***************************************B91f. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}",
+    "content_summary": "Company: AAPL\n        Sector: Technology\n        Industry: Consumer Electronics\n        Market Cap: $3T\n        P/E Ratio: 32.5\n        Dividend Yield: 0.44%\n        52 Week Range: $164.08 - $199.62\n        \n\nNews: AAPL Reports Strong Q4 Earnings\nCom...",
+    "content_length": 304,
+    "created_at": "2025-11-22T14:57:27.338566+00:00",
+    "updated_at": "2025-11-22T22:57:28+00:00",
+    "file_path": "AAPL_knowledge_base.md",
+    "track_id": "insert_20251122_225727_ab9cd6f4",
+    "metadata": {
+      "processing_start_time": 1763823447,
+      "processing_end_time": 1763823448
+    },
+    "chunks_list": [],
+    "multimodal_processed": true
+  }
+}
